@@ -9,6 +9,10 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   images: {
+    // Local networks using NAT64/VPN can resolve the Supabase host to a
+    // private-looking IPv6 address and make the optimizer return 400.
+    // Allow it only in development; production keeps the SSRF guard.
+    dangerouslyAllowLocalIP: process.env.NODE_ENV === "development",
     // Gallery photos live in the project's public Supabase Storage bucket.
     // Keep the optimizer scoped to that host and path.
     remotePatterns: supabaseOrigin
