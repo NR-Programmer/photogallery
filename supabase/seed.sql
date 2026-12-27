@@ -1,0 +1,7 @@
+-- Seed data untuk pengembangan lokal.
+-- Jangan menaruh kredensial atau data pengguna asli di sini.
+--
+-- Baris `profiles` dibuat otomatis oleh trigger `on_auth_user_created` saat
+-- pengguna mendaftar lewat Supabase Auth. Untuk membuat pengguna uji di lokal,
+-- daftar lewat aplikasi atau Supabase Studio pada stack lokal, lalu unggah foto
+-- ke bucket `photos` dengan path `<user_id>/<nama_file>`.
