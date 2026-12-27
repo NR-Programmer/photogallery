@@ -2,6 +2,19 @@
 
 Platform berbagi foto sesuai [PRD.md](PRD.md) v1.0.0: pengunjung dapat melihat galeri dan memberi like tanpa login; pengguna terdaftar dapat mendaftar, masuk, mengunggah, mengedit, dan menghapus foto miliknya. Tahap saat ini adalah **autentikasi, galeri publik, pengelolaan foto, sistem like, serta testing dan optimasi**; yang tersisa hanya deployment (Phase 7).
 
+## Video Penjelasan
+
+- [Video demo PhotoGallery](https://drive.google.com/file/d/1bhT0EZDQdddu8LBiEPF6zTWX9OfxgV-o/view?usp=sharing)
+
+## Database (.sql)
+
+Struktur database tersedia dalam file SQL migration berikut:
+
+- [`20261220122001_init_photogallery.sql`](supabase/migrations/20261220122001_init_photogallery.sql) — tabel, relasi, constraint, index, trigger, RLS, RPC `like_photo`, bucket Storage `photos`, dan policy-nya
+- [`20261220122040_revoke_trigger_function_execute.sql`](supabase/migrations/20261220122040_revoke_trigger_function_execute.sql) — pencabutan izin eksekusi function trigger dari `public`, `anon`, dan `authenticated`
+
+Detail schema dan hasil verifikasi ada di [DATABASE.md](DATABASE.md).
+
 ## Teknologi
 
 | Lapisan         | Teknologi                                                          |
